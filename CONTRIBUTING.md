@@ -31,3 +31,7 @@ Edit `CLAUDE.md`. `SKILL.md` only holds the skill's name and description and poi
 - Open an issue first for large additions
 - PRs for individual checks can go straight to review
 - Keep additions focused — one check per PR is ideal
+
+## Maintainer
+
+This repository is maintained by [@erick-bergamini](https://github.com/erick-bergamini).
