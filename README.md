@@ -62,7 +62,7 @@ A full example report is in [examples/sample-audit-report.md](examples/sample-au
 MIT. See [LICENSE](LICENSE).
 
 <!-- opensourceads:start -->
-<a href="#osa-widget"><img width="100%" alt="erick-bergamini/Shopify-Theme-Audit-Skill growth" src="https://opensourceads.com/api/widget/erick-bergamini/Shopify-Theme-Audit-Skill/card.svg?period=monthly&theme=dark&part=stats"></a><br>
-<a href="https://opensourceads.com/go/erick-bergamini/Shopify-Theme-Audit-Skill"><img width="100%" alt="erick-bergamini/Shopify-Theme-Audit-Skill sponsor" src="https://opensourceads.com/api/widget/erick-bergamini/Shopify-Theme-Audit-Skill/card.svg?period=monthly&theme=dark&part=ad"></a><br>
-<a href="https://opensourceads.com"><img width="100%" alt="Powered by OpenSourceAds" src="https://opensourceads.com/api/widget/erick-bergamini/Shopify-Theme-Audit-Skill/card.svg?period=monthly&theme=dark&part=footer"></a>
+<a href="#osa-widget"><img width="100%" alt="erick-bergamini/Shopify-Theme-Audit-Skill growth" src="https://opensourceads.com/api/widget/erick-bergamini/Shopify-Theme-Audit-Skill/card.svg?period=monthly&theme=light&part=stats"></a><br>
+<a href="https://opensourceads.com/go/erick-bergamini/Shopify-Theme-Audit-Skill"><img width="100%" alt="erick-bergamini/Shopify-Theme-Audit-Skill sponsor" src="https://opensourceads.com/api/widget/erick-bergamini/Shopify-Theme-Audit-Skill/card.svg?period=monthly&theme=light&part=ad"></a><br>
+<a href="https://opensourceads.com"><img width="100%" alt="Powered by OpenSourceAds" src="https://opensourceads.com/api/widget/erick-bergamini/Shopify-Theme-Audit-Skill/card.svg?period=monthly&theme=light&part=footer"></a>
 <!-- opensourceads:end -->
